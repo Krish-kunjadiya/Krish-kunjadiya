@@ -1,10 +1,10 @@
 {
  "username": "Krish-kunjadiya",
- "updated_at": "2026-11-30T00:42:23Z",
+ "updated_at": "2026-12-01T08:42:56Z",
  "followers": 10,
- "total_contributions": 788,
- "active_days": 118,
- "current_streak": 0,
+ "total_contributions": 817,
+ "active_days": 120,
+ "current_streak": 2,
  "longest_streak": 11,
  "best_day": {
   "date": "2026-11-18",
@@ -61,7 +61,11 @@
   },
   {
    "month": "2026-11",
-   "total": 301
+   "total": 318
+  },
+  {
+   "month": "2026-12",
+   "total": 12
   }
  ],
  "repos": [
@@ -72,7 +76,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-11-28T23:56:53Z",
+   "pushed_at": "2026-11-30T00:42:25Z",
    "url": "https://github.com/Krish-kunjadiya/Krish-kunjadiya"
   },
   {
@@ -710,7 +714,7 @@
   {
    "date": "2026-03-14",
    "count": 11,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-03-15",
@@ -785,7 +789,7 @@
   {
    "date": "2026-03-29",
    "count": 8,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-03-30",
@@ -795,7 +799,7 @@
   {
    "date": "2026-03-31",
    "count": 12,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-04-01",
@@ -1310,7 +1314,7 @@
   {
    "date": "2026-07-12",
    "count": 9,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-07-13",
@@ -1565,12 +1569,12 @@
   {
    "date": "2026-09-01",
    "count": 19,
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-09-02",
    "count": 17,
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-09-03",
@@ -1585,7 +1589,7 @@
   {
    "date": "2026-09-05",
    "count": 8,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-09-06",
@@ -1635,7 +1639,7 @@
   {
    "date": "2026-09-15",
    "count": 11,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-09-16",
@@ -1650,7 +1654,7 @@
   {
    "date": "2026-09-18",
    "count": 10,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-09-19",
@@ -1665,7 +1669,7 @@
   {
    "date": "2026-09-21",
    "count": 26,
-   "level": 2
+   "level": 4
   },
   {
    "date": "2026-09-22",
@@ -1680,7 +1684,7 @@
   {
    "date": "2026-09-24",
    "count": 8,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-09-25",
@@ -1785,7 +1789,7 @@
   {
    "date": "2026-10-15",
    "count": 14,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-10-16",
@@ -1840,17 +1844,17 @@
   {
    "date": "2026-10-26",
    "count": 11,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-10-27",
    "count": 20,
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-10-28",
    "count": 14,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-10-29",
@@ -1860,12 +1864,12 @@
   {
    "date": "2026-10-30",
    "count": 9,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-10-31",
    "count": 14,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-11-01",
@@ -1890,7 +1894,7 @@
   {
    "date": "2026-11-05",
    "count": 40,
-   "level": 3
+   "level": 4
   },
   {
    "date": "2026-11-06",
@@ -1935,7 +1939,7 @@
   {
    "date": "2026-11-14",
    "count": 10,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-11-15",
@@ -1950,7 +1954,7 @@
   {
    "date": "2026-11-17",
    "count": 18,
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-11-18",
@@ -1965,17 +1969,17 @@
   {
    "date": "2026-11-20",
    "count": 27,
-   "level": 2
+   "level": 4
   },
   {
    "date": "2026-11-21",
    "count": 28,
-   "level": 2
+   "level": 4
   },
   {
    "date": "2026-11-22",
    "count": 10,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-11-23",
@@ -1990,7 +1994,7 @@
   {
    "date": "2026-11-25",
    "count": 11,
-   "level": 1
+   "level": 2
   },
   {
    "date": "2026-11-26",
@@ -2014,8 +2018,13 @@
   },
   {
    "date": "2026-11-30",
-   "count": 0,
-   "level": 0
+   "count": 17,
+   "level": 3
+  },
+  {
+   "date": "2026-12-01",
+   "count": 12,
+   "level": 2
   }
  ]
 }
