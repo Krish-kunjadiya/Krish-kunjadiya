@@ -14,16 +14,16 @@ text{font-variant-numeric:tabular-nums}
 .n{animation:nudge 1.8s ease-in-out infinite;transform-box:fill-box}
 @media (prefers-reduced-motion:reduce){.r,.f,.g,.p,.live,.n{animation:none!important}}
 
-@keyframes march{0%{transform:translateX(-18px)}25%{transform:translateX(-6px)}50%{transform:translateX(12px)}75%{transform:translateX(-6px)}100%{transform:none}}
-@keyframes aim{from{transform:translateX(-72px)}to{transform:none}}
-@keyframes shot{0%{opacity:1;transform:translateY(15px)}99%{opacity:1;transform:none}100%{opacity:0;transform:none}}
-@keyframes hit{0%,83%{opacity:1}86%{opacity:0}90%{opacity:1}93%{opacity:0}96%{opacity:1}100%{opacity:0}}
-@keyframes burst{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(1.5)}}
-.march{animation:march 1.4s steps(1,end) both}
-.aim{animation:aim 1.2s steps(6,end) .2s both}
-.shot{opacity:0;animation:shot .24s steps(3,end) 1.5s forwards}
-.hit{opacity:0;animation:hit 2.1s steps(1,end) both}
-.burst{opacity:0;transform-box:fill-box;transform-origin:center;animation:burst .35s steps(3,end) 1.74s forwards}
+@keyframes march{0%{transform:translateX(-12px)}7%{transform:translateX(-18px)}14%{transform:translateX(-12px)}21%{transform:translateX(-6px)}28%,60%{transform:none}68%{transform:translateX(6px)}76%{transform:translateX(12px)}84%{transform:translateX(6px)}92%{transform:none}96%,100%{transform:translateX(-6px)}}
+@keyframes aim{0%,6%{transform:translateX(-72px)}28%,66%{transform:none}100%{transform:translateX(-72px)}}
+@keyframes shot{0%,35.9%{opacity:0;transform:translateY(15px)}36%{opacity:1;transform:translateY(15px)}41%{opacity:1;transform:none}41.1%,100%{opacity:0;transform:none}}
+@keyframes hit{0%{opacity:1}41%{opacity:0}43%{opacity:1}45%{opacity:0}47%{opacity:1}49%{opacity:0}86%{opacity:1}88%{opacity:0}90%,100%{opacity:1}}
+@keyframes burst{0%,40.9%{opacity:0;transform:scale(.4)}41%{opacity:1;transform:scale(.4)}48%,100%{opacity:0;transform:scale(1.5)}}
+.march{animation:march 4.8s steps(1,end) infinite}
+.aim{animation:aim 4.8s steps(6,end) infinite}
+.shot{opacity:0;animation:shot 4.8s steps(3,end) infinite}
+.hit{animation:hit 4.8s steps(1,end) infinite}
+.burst{opacity:0;transform-box:fill-box;transform-origin:center;animation:burst 4.8s steps(3,end) infinite}
 @media (prefers-reduced-motion:reduce){.march,.aim,.shot,.hit,.burst{animation:none!important}}
 </style><g transform="translate(4.000 0)">
 <defs><pattern id="grid" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M8 0H0V8" fill="none" stroke="#1e1e1e"/></pattern>
