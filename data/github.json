@@ -1,10 +1,10 @@
 {
  "username": "Krish-kunjadiya",
- "updated_at": "2026-12-31T23:51:12Z",
+ "updated_at": "2027-01-02T00:02:22Z",
  "followers": 10,
  "total_contributions": 1123,
  "active_days": 141,
- "current_streak": 1,
+ "current_streak": 0,
  "longest_streak": 11,
  "best_day": {
   "date": "2026-11-18",
@@ -62,6 +62,10 @@
   {
    "month": "2026-12",
    "total": 318
+  },
+  {
+   "month": "2027-01",
+   "total": 0
   }
  ],
  "repos": [
@@ -72,7 +76,7 @@
    "stars": 0,
    "fork": false,
    "archived": false,
-   "pushed_at": "2026-12-30T23:57:20Z",
+   "pushed_at": "2026-12-31T23:51:15Z",
    "url": "https://github.com/Krish-kunjadiya/Krish-kunjadiya"
   },
   {
@@ -2031,6 +2035,16 @@
    "date": "2026-12-31",
    "count": 3,
    "level": 1
+  },
+  {
+   "date": "2027-01-01",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2027-01-02",
+   "count": 0,
+   "level": 0
   }
  ]
 }
